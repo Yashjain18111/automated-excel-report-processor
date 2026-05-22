@@ -2,15 +2,6 @@
 
 A Python-based reporting pipeline that ingests multiple Excel files, cleans and validates records, generates monthly business summaries, creates charts, and exports dashboard-ready outputs.
 
-## Why this project is strong for interviews
-
-This project demonstrates practical skills companies care about:
-
-- **Automation:** removes manual Excel consolidation work.
-- **Reporting:** produces reusable monthly summaries and final reports.
-- **Operational workflow support:** standardizes messy operational data.
-- **Business process improvement:** turns raw files into decision-ready outputs.
-
 ## Project workflow
 
 1. **Load input files** from `input/*.xlsx`.
@@ -80,13 +71,6 @@ After running, check `output/`:
 - `data_quality_report.csv`
 - `final_report.xlsx` (multiple sheets)
 - `charts/monthly_sales_chart.png`
-
-## Interview talking points (use these)
-
-- Designed a **modular ETL-style pipeline** (`loader`, `cleaner`, `transformer`, `summarizer`, `visualizer`, `exporter`).
-- Added **data quality metrics** to show reliability and auditability.
-- Built outputs for both **business users** (Excel report) and **analytics tools** (CSV for dashboards).
-- Ensured pipeline is reusable and easy to extend with new KPIs/charts.
 
 ## Next improvements (optional)
 
